@@ -13,5 +13,5 @@ keywords:
   - storage
 sources:
   - https://github.com/piraeusdatastore/linstor-cluster
-version: 1.3.2
+version: 1.3.3
 appVersion: "v2.10.0"

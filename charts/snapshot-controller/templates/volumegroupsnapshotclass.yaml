@@ -4,7 +4,7 @@
 {{- range concat .Values.volumeGroupSnapshotClasses }}
 ---
 kind: VolumeGroupSnapshotClass
-apiVersion: groupsnapshot.storage.k8s.io/v1beta1
+apiVersion: groupsnapshot.storage.k8s.io/v1
 metadata:
   name: {{ .name }}
 {{- with .annotations }}
